@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "lazyb_apocalypse:cooked_contaminated_beef",
+    "lazyb_apocalypse:cooked_contaminated_porkchop",
+    "lazyb_apocalypse:cooked_contaminated_chicken",
+    "lazyb_apocalypse:cooked_contaminated_mutton"
+  ]
+}

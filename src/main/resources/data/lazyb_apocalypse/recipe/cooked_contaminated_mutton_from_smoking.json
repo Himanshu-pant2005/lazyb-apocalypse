@@ -1,0 +1,15 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "lazyb_apocalypse:cooking_enabled"
+    }
+  ],
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": "lazyb_apocalypse:contaminated_mutton",
+  "result": {
+    "id": "lazyb_apocalypse:cooked_contaminated_mutton"
+  }
+}

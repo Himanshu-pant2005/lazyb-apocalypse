@@ -1,0 +1,15 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "lazyb_apocalypse:cooking_enabled"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "lazyb_apocalypse:contaminated_porkchop",
+  "result": {
+    "id": "lazyb_apocalypse:cooked_contaminated_porkchop"
+  }
+}

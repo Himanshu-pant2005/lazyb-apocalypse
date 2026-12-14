@@ -1,0 +1,11 @@
+{
+  "message.lazyb_apocalypse.outbreak": "Something is wrong with the animals...",
+  "item.lazyb_apocalypse.contaminated_beef": "Contaminated Raw Beef",
+  "item.lazyb_apocalypse.cooked_contaminated_beef": "Cooked Contaminated Beef",
+  "item.lazyb_apocalypse.contaminated_porkchop": "Contaminated Raw Porkchop",
+  "item.lazyb_apocalypse.cooked_contaminated_porkchop": "Cooked Contaminated Porkchop",
+  "item.lazyb_apocalypse.contaminated_chicken": "Contaminated Raw Chicken",
+  "item.lazyb_apocalypse.cooked_contaminated_chicken": "Cooked Contaminated Chicken",
+  "item.lazyb_apocalypse.contaminated_mutton": "Contaminated Raw Mutton",
+  "item.lazyb_apocalypse.cooked_contaminated_mutton": "Cooked Contaminated Mutton"
+}

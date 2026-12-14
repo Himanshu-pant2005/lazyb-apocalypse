@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "lazyb_apocalypse",
+  "version": "${version}",
+  "name": "LAZYB Apocalypse",
+  "description": "A delayed meteor infection for the LAZYB survival series: infected animals, contaminated meat and eternal night.",
+  "authors": ["LAZYB"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/lazyb_apocalypse/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.lazyb.apocalypse.LazybApocalypse"]
+  },
+  "mixins": ["lazyb_apocalypse.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "contagion": "*",
+    "aioa": "*"
+  }
+}

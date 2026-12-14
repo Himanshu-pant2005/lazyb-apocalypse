@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "lazyb_apocalypse_gametest",
+  "version": "1.0.0",
+  "name": "LAZYB Apocalypse tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.lazyb.apocalypse.gametest.LazybGameTests"]
+  },
+  "depends": {
+    "lazyb_apocalypse": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}
